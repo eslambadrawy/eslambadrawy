@@ -13,7 +13,7 @@ I design and build scalable backend systems, distributed services, and high-thro
 
 ### 🛠️ Tech Stack
 
-- **Languages:** PHP, JavaScript, c++ , Python
+- **Languages:** PHP, JavaScript, C++, Python
 - **Backend:** Laravel, Node.js
 - **Databases:** MySQL, Redis
 - **Infrastructure:** AWS, Docker, Kubernetes, Nginx
@@ -30,4 +30,4 @@ I design and build scalable backend systems, distributed services, and high-thro
 <a href="mailto:zosaranime@gmail.com">Send me an email</a>
 
 ## Skills
-[![My Skills](https://skillicons.dev/icons?i=php,js,ts,py,laravel,nodejs,mysql,redis,aws,docker,kubernetes,nginx,linux,bash,git,githubactions&theme=dark&perline=8)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=php,js,cpp,py,laravel,nodejs,mysql,redis,aws,docker,kubernetes,nginx,linux,bash,git,githubactions&theme=dark&perline=8)](https://skillicons.dev)
