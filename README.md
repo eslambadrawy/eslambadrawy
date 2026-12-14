@@ -1,17 +1,33 @@
-<img src="header.png" alt="Hi, I'm Eslam – Backend Web Developer building scalable APIs & systems">
+<h2> Hi 👋 I'm Eslam <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> </h2>
 
-<h2>🧑‍💻 About & Portfolio</h2>
-<p>Backend Web Developer focused on building scalable APIs, clean architectures, and reliable server-side systems. Explore my projects, technical stack, and how I can help your team.</p>
-<p><a href="https://your-portfolio-link.com" target="_blank" rel="noreferrer nofollow"><img src="https://img.shields.io/badge/Visit%20My%20Portfolio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Visit my portfolio" height="32"></a></p>
+**Backend Web Engineer | Scalable APIs & Real-Time Systems**
 
-<h2>🚀 Featured Backend Project</h2>
-<p>Production-ready backend service / starter architecture with authentication, database modeling, and clean API design.</p>
-<a href="https://your-project-link.com" target="_blank" rel="noreferrer nofollow">
-  <img src="featured-project.png" alt="Featured Backend Project – Scalable API & System Architecture" width="100%">
-</a>
+I design and build scalable backend systems, distributed services, and high-throughput APIs with a focus on reliability, performance, and clean architecture.
 
-<h2>🛠️ Tech Stack & Highlights</h2>
-<p>APIs, databases, caching, authentication, and backend tooling tailored to your current stack.</p>
-<a href="https://github.com/your-username" target="_blank" rel="noreferrer nofollow">
-  <img src="backend-overview.png" alt="Backend Architecture & Tech Stack Overview" width="100%">
-</a>
+### 🚀 What I Do
+
+- Build high-performance RESTful & real-time APIs and microservices.
+- Design scalable database schemas, caching layers, and background job queues.
+- Implement real-time communication and event-driven workflows.
+- Write clean, maintainable code and follow strong backend engineering practices.
+
+### 🛠️ Tech Stack
+
+- **Languages:** PHP, JavaScript, c++ , Python
+- **Backend:** Laravel, Node.js
+- **Databases:** MySQL, Redis
+- **Infrastructure:** AWS, Docker, Kubernetes, Nginx
+- **Protocols & Real-Time:** TCP/IP, MQTT, WebSocket, SSE
+
+### 📚 Currently Exploring
+
+- AWS Solutions Architecture & Cloud-Native Design
+- Distributed systems and event-driven patterns
+- Rust programming
+
+### 📫 Contact
+
+<a href="mailto:zosaranime@gmail.com">Send me an email</a>
+
+## Skills
+[![My Skills](https://skillicons.dev/icons?i=php,js,ts,py,laravel,nodejs,mysql,redis,aws,docker,kubernetes,nginx,linux,bash,git,githubactions&theme=dark&perline=8)](https://skillicons.dev)
