@@ -1,4 +1,4 @@
-<img src="header.png" alt="Hi, I'm Michael – Senior Vue.js & Nuxt freelancer for complex web apps">
+<img src="header.png" alt="Hi, I'm Eslam – Senior Vue.js & Nuxt freelancer for complex web apps">
 <h2>🧑‍💻 Portfolio</h2>
 <p>Senior Vue.js &amp; Nuxt freelancer for complex web apps. Check out my projects, services and how I can help your team.</p>
 <p><a href="https://mokkapps.de" target="_blank" rel="noreferrer nofollow"><img src="https://img.shields.io/badge/Visit%20mokkapps.de-00342F?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="Visit my portfolio" height="32"></a></p>
